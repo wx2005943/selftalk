@@ -1,0 +1,11 @@
+numpy==1.21.6
+scipy==1.9.1
+librosa
+tqdm
+transformers==4.26.0
+trimesh==3.20.1
+pyrender==0.1.45
+opencv-python
+# 手动指定 tokenizers 预编译版本，避免需要 Rust 编译器
+tokenizers==0.13.3
+
